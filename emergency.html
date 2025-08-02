@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Call System</title>
+    <link rel="stylesheet" href="emergency.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="header-2">
+            <a href="#" class="logo"> <i class="fa-solid fa-heart" style="color: red;"></i> CareConnect </a>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="emergency.html">Emergency Call</a>
+                <a href="index.html">Reviews</a>
+                <a href="index.html">Feedback</a>
+            </nav>
+        </div>
+    </header>
+
+    <br><br><br> <br> <br>
+    <div class="container">
+        <h2>Emergency Call System</h2>
+
+        <input type="text" id="nameInput" placeholder="Enter Contact Name">
+        <input type="tel" id="numberInput" placeholder="Enter Phone Number">
+        <button onclick="saveContact()">Save Contact</button>
+
+        <h3>Saved Contacts</h3>
+        <ul id="contactsList"></ul>
+
+        <h3>Schedule an Emergency Call</h3>
+        <select id="scheduleContact"></select>
+        <input type="time" id="scheduleTime">
+        <button onclick="scheduleCall()">Schedule Call</button>
+
+        <h3>Voice Assistant</h3>
+        <button onclick="startVoiceCommand()">🎙️ Call by Voice</button>
+    </div>
+
+    <script src="emergency.js"></script>
+</body>
+</html>

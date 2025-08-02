@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Virtual Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="header-2">
+            <a href="#" class="logo"> <i class="fa-solid fa-heart" style="color: red;"></i> CareConnect </a>
+
+            <nav class="navbar">
+                <a href="#app">Home</a>
+                <a href="emergency.html">Emergency Call</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#blogs">Feedback</a>
+                <i id="login-btn" class="fas fa-user"></i> <!-- Clickable login icon -->
+            </nav>
+        </div>
+    </header>
+
+    <!-- bottom navbar  -->
+
+    <nav class="bottom-navbar">
+        <a href="#home" class="fas fa-home"></a>
+        <a href="emergency.html" class="fas fa-tags"></a>
+        <a href="#reviews" class="fas fa-comments"></a>
+        <a href="#blogs" class="fas fa-comment-alt"></a>
+    </nav>
+
+    
+    <!-- Login Form -->
+    <div class="login-form-container">
+        <form action="">
+            <i id="close-login-btn" class="fas fa-times"></i> <!-- Close button inside the form -->
+            <h3>Sign In</h3>
+            <span>Username</span>
+            <input type="email" class="box" placeholder="Enter your email">
+            <span>Password</span>
+            <input type="password" class="box" placeholder="Enter your password">
+            <div class="checkbox">
+                <input type="checkbox" id="remember-me">
+                <label for="remember-me">Remember me</label>
+            </div>
+            <input type="submit" value="Sign In" class="btn">
+            <p>Forgot password? <a href="#">Click here</a></p>
+            <p>Don't have an account? <a href="#">Create one</a></p>
+        </form>
+    </div>
+
+    <!-- CONTENT -->
+    <section class="home" id="home">
+
+        <div class="row">
+    
+            <div class="content">
+                <p style="font-size: medium;">Stay safe, independent, and connected with our smart AI assistant. Voice commands, reminders, and emergency support—care at your fingertips!</p>
+            </div>
+            
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Actual Code -->
+    <div id="app">
+        <h1>Virtual Assistant for Elderly</h1>
+        
+        <!-- Displaying the real-time clock -->
+        <div id="clock"></div>
+        
+        <!-- Start listening for voice commands -->
+        <div>
+            <button id="start-listening-btn">Start Listening</button>
+            <p id="status">Press the button and speak</p>
+        </div>
+        
+        <!-- Manual alarm setup section -->
+        <div>
+            <label for="alarm-time">Set Alarm Time:</label>
+            <input type="time" id="alarm-time">
+            
+            <!-- AM/PM dropdown to select time format -->
+            <select id="ampm">
+                <option value="AM">AM</option>
+                <option value="PM">PM</option>
+            </select>
+            
+            <input type="text" id="task" placeholder="Enter Task">
+            <button id="set-alarm-btn">Set Alarm</button>
+        </div>
+        
+        <!-- Display list of active alarms -->
+        <ul id="alarm-list"></ul> 
+        
+        <!-- Audio element for alarm sound -->
+        <audio id="alarmSound" src="alarm.mp3"></audio>
+    </div>
+    <br>
+    <br>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <form action="">
+            <h3>subscribe for latest updates</h3>
+            <input type="email" name="" placeholder="enter your email" id="" class="box">
+            <input type="submit" value="subscribe" class="btn">
+        </form>
+    
+    </section>
+
+    <!-- REVIEWS -->
+
+    <section class="reviews" id="reviews">
+
+        <h1 class="heading"> <span>client's reviews</span> </h1>
+    
+        <div class="swiper reviews-slider">
+    
+            <div class="swiper-wrapper">
+    
+                <div class="swiper-slide box">
+                    <img src="https://raw.githubusercontent.com/KordePriyanka/Books4MU-Book-Store-Website-/main/image/pic-1.png" alt="">
+                    <h3>ujjwal </h3>
+                    <p>Very Helpful! – The voice assistant makes setting reminders super easy, and the emergency call feature is a great safety addition.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="https://raw.githubusercontent.com/KordePriyanka/Books4MU-Book-Store-Website-/main/image/pic-2.png" alt="">
+                    <h3>marry </h3>
+                    <p>Easy to Use – The simple interface and large buttons are perfect for elderly users, making navigation effortless.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="https://raw.githubusercontent.com/KordePriyanka/Books4MU-Book-Store-Website-/main/image/pic-3.png" alt="">
+                    <h3>Raghu </h3>
+                    <p>Voice Recognition Needs Improvement – Sometimes, it doesn’t catch the exact words, leading to incorrect task entries.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="https://raw.githubusercontent.com/KordePriyanka/Books4MU-Book-Store-Website-/main/image/pic-4.png" alt="">
+                    <h3>Pooja </h3>
+                    <p>Loud and Clear Alerts – The voice reminders are clear and easy to hear, ensuring no task is missed.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="https://raw.githubusercontent.com/KordePriyanka/Books4MU-Book-Store-Website-/main/image/pic-5.png" alt="">
+                    <h3>Abhinav </h3>
+                    <p>Would Love Offline Mode – It would be great if basic reminders and alarms worked without the internet.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="https://raw.githubusercontent.com/KordePriyanka/Books4MU-Book-Store-Website-/main/image/pic-6.png" alt="">
+                    <h3>Sidddhi </h3>
+                    <p>Great Concept! – This app is a lifesaver for seniors, making daily life more organized and stress-free.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+    
+            </div>
+    
+        </div>
+
+        <!-- FEEDBACK -->
+    <section class="blogs" id="blogs">
+
+        <h1 class="heading"> <span>feedback</span> </h1>
+    
+        <section class="newsletter">
+    
+            <form action="">
+                <h3>give your feedback here...</h3>
+                <a href="./feedback.html" class="btn">Feedback</a>
+                <!-- <a href="./feedback.html"><input type="submit" value="feedback"> -->
+                </a>
+            </form>
+    
+        </section>
+    </section>
+    
+    <!-- feedback section ends -->
+
+    <!-- footer section starts  -->
+    
+    <section class="footer">
+    
+        <div class="box-container">
+    
+            <div class="box">
+                <h3>our locations</h3>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> india </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> USA </a>
+            </div>
+    
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="./index.html"> <i class="fas fa-arrow-right"></i> home </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> emergency call </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> reviews </a>
+                <a href="./feedback.html"> <i class="fas fa-arrow-right"></i> feedback </a>
+            </div>
+    
+            <div class="box">
+                <h3>extra links</h3>
+                <a href="#"> <i class="fas fa-arrow-right"></i> account info </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> privacy policy </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> payment method </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> our serivces </a>
+            </div>
+    
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"> <i class="fas fa-phone"></i> 9573248621 </a>
+                <a href="#"> <i class="fas fa-envelope"></i> info@CareConnect.com </a>
+                <img src="https://raw.githubusercontent.com/KordePriyanka/Books4MU-Book-Store-Website-/main/image/worldmap.png" class="map" alt="">
+            </div>
+    
+        </div>
+    
+        <div class="share">
+            <a href="#" class="fab fa-facebook-f"></a>
+            <a href="https://twitter.com/priyankakorde" class="fab fa-twitter"></a>
+            <a href="https://www.instagram.com" class="fab fa-instagram"></a>
+            <a href="https://www.linkedin.com" class="fab fa-linkedin"></a>
+        </div>
+    
+        <div class="credit"> created by <span>SG TEAM </span>copyright ©2025 all rights reserved! </div>
+    
+    </section>
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
